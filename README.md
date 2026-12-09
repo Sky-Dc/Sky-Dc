@@ -85,7 +85,7 @@
 </div>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/main/assets/radar.svg">
+  <a href="https://raw.githubusercontent.com/Sky-Dc/Sky-Dc/main/assets/radar.svg">
     <img src="assets/radar.svg" alt="Radar das linguagens que mais uso e estatísticas do GitHub" width="100%">
   </a>
 </p>

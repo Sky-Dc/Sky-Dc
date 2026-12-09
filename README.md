@@ -80,38 +80,17 @@
 ---
 
 ### 
+  ## Languages ​​and activity
 
 </div>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/main/assets/radar.svg">
+    <img src="assets/radar.svg" alt="Radar das linguagens que mais uso e estatísticas do GitHub" width="100%">
+  </a>
+</p>
 
 <div align="center">
-
-<table border="0">
-<tr>
-<td valign="middle" align="center">
-
-<img height="120" src="https://raw.githubusercontent.com/nikitha11925/nikitha11925/main/wave.gif" alt="waving pixel Nikitha" />
-
-</td>
-<td valign="middle">
-
-<pre>
-  .   .     . .      .  .   .  .      .    . .
-  |   |     | |       \  \ /  /       |    | |
-  |---| .-. | | .-.    \  \  /.-. .--.| .-.| |
-  |   |(.-' | |(   )    \/ \/(   )|   |(   | '
-  '   ' `--'`-`-`-'      ' '  `-' '   `-`-'`-o
-</pre>
-
-</td>
-</tr>
-</table>
-
-[![typing](https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&pause=1200&color=FFB3DE&center=true&vCenter=true&width=460&height=30&lines=%E2%96%B8+system+online+%E2%80%94+welcome_;%E2%96%B8+%CB%96%E2%8A%B9%F0%96%A5%94+point%2C+click%2C+explore)](https://github.com/nikitha11925)
-
-</div>
-
-<br/>
-
 ---
 
 ## :headphones: Spotify Playing

@@ -6,7 +6,7 @@
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=karamazovjk&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
   <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=25&center=true&vCenter=true&width=433&height=50&lines=Estudiante+de+ingenieria;Aprendiendo+cada+nuevo+dia;Todo+es+parte+del+proceso;Sanar+aprender+seguir;Siempre+optimista+@"></p>
+<img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=25&center=true&vCenter=true&width=433&height=50&lines=AI+Engineering+Student;Learning+every+new+day;Todo+es+parte+del+proceso;Sanar+aprender+seguir;Always+optimistic+@"></p>
 </div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=karamazovjk&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>

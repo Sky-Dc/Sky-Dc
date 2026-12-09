@@ -84,7 +84,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg">
+    srcset="https://raw.githubusercontent.com/Sky-Dc/Sky-Dc/output/pacman-contribution-graph-dark.svg">
 
   <source media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/Sky-Dc/Sky-Dc/output/pacman-contribution-graph.svg">

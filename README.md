@@ -3,11 +3,13 @@
   <img src="spiral-header.svg" width="100%" alt="Welcome to Eslyn Github" />
 </p>
 
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=karamazovjk&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
   <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=25&center=true&vCenter=true&width=433&height=50&lines=Estudiante+de+ingenieria;Aprendiendo+cada+nuevo+dia;Todo+es+parte+del+proceso;Sanar+aprender+seguir;Siempre+optimista+@"></p>
 </div>
 
----
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=karamazovjk&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <p align="center">
   <br>
@@ -21,7 +23,6 @@
 
 </p>
 
-
 <details align="center">
 
 <summary> <b> <samp> Light bonfire </samp></b></summary>
@@ -30,7 +31,6 @@
 
 <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/bonefire.gif" width="200"/>
 
----
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 ![Static Badge](https://img.shields.io/badge/Thanks%20for%20visiting!-05122A)
@@ -38,7 +38,6 @@
 ![GitHub followers](https://img.shields.io/github/followers/Sky-Dc?style=flat&logo=github&color=05122A&labelColor=05122A)
 ![Profile Views](https://komarev.com/ghpvc/?username=Sky-Dc&style=flat&labelolor=05122A&color=05122A)
 
----
 
 <br>
 
@@ -48,31 +47,21 @@
       
   <tr>
     <td colspan="2" valign="middle">
-  <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="35px">&nbsp; A few things about me   
+  <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="35px">&nbsp; A soul full of star   
 
   </tr>
   <tr>
     <td valign="middle" width="70%">
       <br>
-      <b>Consistency breeds excellence. <br><br>
-        
-   I am an Artificial Intelligence Engineering student currently in my third semester. I consider myself a deeply curious and observant person, driven by great determination to achieve every goal I set for myself. I enjoy the process of discovering how things    work and finding creative solutions to any problem I encounter. <b>Updrop</b> I greatly enjoy well-organized spaces and projects that reflect dedication and attention to detail. For me, the path to success is built day by day, combining persistence with the patience needed to overcome obstacles with maturity and resilience. 
-   <br>
-   <br>
-    </td>
-    <td align="center" valign="middle" width="30%">
-      <a href="https://postimg.cc/NyFKLkth">
-        <img width="735" height="734" alt="Nyxen&#39;s symbol" src="https://github.com/user-attachments/assets/0dc66f60-4507-4e3a-a2fb-25aba7f335f3" />
-      </a>
-    </td>
-  </tr>
-</table>
+     <p align="center">
+  <img src="about-me.svg" width="100%" alt="About me" />
+</p>
 
 ---
 
-## :headphones: Spotify Playing
-
-[![Programming Music](https://img.shields.io/badge/Programming%20Music-%231DB954.svg?&style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/playlist/1FWq5Cu05LmtSHgFEXRnZO?si=FozGJF9nRXq2wTv_JpN2wQ) [![KPOP Music](https://img.shields.io/badge/KPOP%20Music-%231DB954.svg?&style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/playlist/2DFExFNWYOwQMZy6wUeCxX?si=s1Ndgj8hTg-r8zLlvRgv1Q) [![PPOP Music](https://img.shields.io/badge/PPOP%20Music-%231DB954.svg?&style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/playlist/58bZKfJFpUl2CwWET1QJ3X?si=259YV8_VRS-IKHsFZMmPTQ)
+<p align="center">
+  <img src="tech-reel.svg" width="100%" alt="Tech stack" />
+</p>
 
 ---
 
@@ -90,23 +79,16 @@
 <a href="https://www.facebook.com/alice.ramirez.165201"><img src="https://img.shields.io/badge/-Facebook-1877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"/></a>
 </p>
 
-
 ---
-
 
  ### 🧰 &nbsp;Other Tools 
   
   ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
   ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-  ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-
-code&logoColor=white)&nbsp;
+  ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
   ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)&nbsp;
- 
----
+  
 
-<p align="center">
-  <img src="tech-reel.svg" width="100%" alt="Tech stack" />
-</p>
 
 ✨ Gracias por visitar mi perfil ✨
 

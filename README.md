@@ -15,7 +15,7 @@
   <br>
   <samp>
     Hello! My name is <b><a rel="nofollow noopener noreferrer" target="_blank" href="https://tanx.dev">Eimy</a></b>.
-    <br> I am an Artificial Intelligence Engineering student.<br>
+    <br> Feel free to explore my repository.<br>
 
 </samp>
 

@@ -80,18 +80,37 @@
 ---
 
 ### 
-<h2 align="center"> Commit Activity</h2>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Sky-Dc/Sky-Dc/output/pacman-contribution-graph-dark.svg">
+</div>
 
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Sky-Dc/Sky-Dc/output/pacman-contribution-graph.svg">
+<div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Sky-Dc/Sky-Dc/output/pacman-contribution-graph-dark.svg">
-</p>
+<table border="0">
+<tr>
+<td valign="middle" align="center">
+
+<img height="120" src="https://raw.githubusercontent.com/nikitha11925/nikitha11925/main/wave.gif" alt="waving pixel Nikitha" />
+
+</td>
+<td valign="middle">
+
+<pre>
+  .   .     . .      .  .   .  .      .    . .
+  |   |     | |       \  \ /  /       |    | |
+  |---| .-. | | .-.    \  \  /.-. .--.| .-.| |
+  |   |(.-' | |(   )    \/ \/(   )|   |(   | '
+  '   ' `--'`-`-`-'      ' '  `-' '   `-`-'`-o
+</pre>
+
+</td>
+</tr>
+</table>
+
+[![typing](https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&pause=1200&color=FFB3DE&center=true&vCenter=true&width=460&height=30&lines=%E2%96%B8+system+online+%E2%80%94+welcome_;%E2%96%B8+%CB%96%E2%8A%B9%F0%96%A5%94+point%2C+click%2C+explore)](https://github.com/nikitha11925)
+
+</div>
+
+<br/>
 
 ---
 

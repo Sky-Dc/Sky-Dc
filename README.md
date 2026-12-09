@@ -1,10 +1,7 @@
 
-<div align="center">
-
-<img width="1774" height="887" alt="ChatGPT Image 11 jun 2026, 10_14_29 a m" src="https://github.com/user-attachments/assets/dd03b9ad-d259-408e-9e55-798204cf020c" />
-
 <p align="center">
-  <h1 align="center">Welcome to <a href="https://github.com/Sky-Dc">my </a>  profile </h1>
+  <img src="spiral-header.svg" width="100%" alt="Welcome to Eslyn Github" />
+</p>
 
   <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=25&center=true&vCenter=true&width=433&height=50&lines=Estudiante+de+ingenieria;Aprendiendo+cada+nuevo+dia;Todo+es+parte+del+proceso;Sanar+aprender+seguir;Siempre+optimista+@"></p>

@@ -91,5 +91,7 @@
 
  Gracias por visitar mi perfil (≧ヮ≦) 💕
 
+ ▶︎ •၊၊||၊|။||||။‌‌‌‌‌၊|• 0:10
+
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=karamazovjk&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>

@@ -87,8 +87,8 @@
   ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
   ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
   ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)&nbsp;
-  
 
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=karamazovjk&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 ✨ Gracias por visitar mi perfil ✨
 
